@@ -14,8 +14,6 @@ AR Integration: AR.js, Model-Viewer, Three.js</h5>
 
 <h5>Installation
   
-Clone this repository: git clone https://github.com/Jash-459/FurniWorld-AR-ecommerce.git
-
 To setup new environment on your device follow tutorial:- https://youtu.be/LQTMqGns7Co?si=p6RTaCh4Zb1N7tbj
 
 Install dependencies: pip install -r requirements.txt
